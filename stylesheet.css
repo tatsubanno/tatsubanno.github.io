@@ -145,3 +145,8 @@ td img {
 td p:last-child {
   margin-bottom: 0;
 }
+
+/* .pub-summary: one-line summary under each publication */
+.pub-summary {
+  margin-top: 8px;
+}
