@@ -216,6 +216,8 @@
 		font-size: 14px;
 		background-color: #eee;
 		padding: 16px;
+		overflow-x: auto;
+		text-align: left;
 	}
 
 	.blue {
@@ -350,17 +352,17 @@
 
 			<div style="clear: both">
 				<div class="paper-btn-parent">
-					<a class="paper-btn disabled" aria-disabled="true">
+					<a class="paper-btn" href="https://arxiv.org/abs/2509.23888">
 						<span class="material-symbols-outlined"> description </span>
 						arXiv
 					</a>
-					<a class="paper-btn disabled" aria-disabled="true">
-						<span class="material-symbols-outlined"> file_download </span>
-						Dataset
-					</a>
-					<a class="paper-btn disabled" aria-disabled="true">
+					<a class="paper-btn" href="https://github.com/ut-vision/AssemblyHands-X">
 						<span class="material-symbols-outlined"> code </span>
 						Code
+					</a>
+					<a class="paper-btn" href="https://huggingface.co/datasets/ut-vision/AssemblyHands-X">
+						<span class="material-symbols-outlined"> file_download </span>
+						Dataset
 					</a>
 				</div>
 			</div>
@@ -370,7 +372,7 @@
 
 			<figure style="width: 100%; float: left">
 				<div style="position: relative; padding-top: 56.25%;">
-					<iframe src="https://www.youtube.com/embed/X4FGwTXcM2g?autoplay=1&mute=1&playsinline=1"
+					<iframe src="https://www.youtube.com/embed/IAgsBOEVutM?autoplay=1&mute=1&playsinline=1"
 						title="YouTube video player"
 						style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0;"
 						allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -390,6 +392,9 @@
 			<h2>News</h2>
 			<hr>
 			<div class="row">
+				<div><span class="material-symbols-outlined"> description </span> [Dec
+					31st 2026] Code &amp; Data released.
+				</div>
 				<div><span class="material-symbols-outlined"> description </span> [Oct
 					28th 2026] Project page released.
 				</div>
@@ -403,6 +408,35 @@
 				Bimanual human activities inherently involve coordinated movements of the hands and body, which are also grounded in the surrounding visual context such as the objects being manipulated. Despite this tight coordination, existing benchmarks are not designed to study this synergy systematically: annotating either hand or body pose alone, or relying on marker-based capture that alters the visual appearance away from natural recordings. To bridge this gap, we introduce <em>AssemblyHands-X</em>, the first markerless 3D hand-body benchmark for understanding bimanual human activities. Building on the multi-view markerless videos of the Assembly101 dataset, we reconstruct temporally consistent SMPL-X hand-body motion for 2.8M images through a multi-view annotation pipeline. Using this dataset, we systematically analyze how the synergy among hand, body, and visual cues influences bimanual action recognition. Through experiments with multi-view
 annotated poses on AssemblyHands-X and single-view estimated poses on the large-scale Assembly101 dataset, we show that (1) combining 3D hand and body cues significantly improves verb recognition, and (2) modeling these pose cues jointly with video further boosts action recognition performance. These findings highlight the importance of modeling multimodal synergy for a holistic understanding of bimanual activities.
 			</p>
+		</section>
+
+		<section id="license">
+			<h2>License</h2>
+			<hr>
+			<p>
+				<a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/"><img alt="Creative Commons License"
+						style="border-width:0"
+						src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" /></a><br />AssemblyHands-X is licensed
+				under a <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">Creative Commons
+					Attribution-NonCommercial 4.0 International License</a>. The terms of this license are:
+			</p>
+			<p><strong>Attribution</strong> : You must give appropriate credit, provide a link to the license, and
+				indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests
+				the licensor endorses you or your use.</p>
+			<p><strong>NonCommercial</strong> : You may not use the material for commercial purposes.</p>
+		</section>
+
+		<section id="bibtex">
+			<h2>Citation</h2>
+			<hr>
+			<pre><code>@inproceedings{banno2027assemblyhands,
+  title={AssemblyHands-X: Modeling Hand, Body, and Visual Context for Understanding Bimanual Human Activities},
+  author={Banno, Tatsuro and Ohkawa, Takehiko and Suzuki, Naru and Liu, Ruicong and Kwon, Taein and He, Kun and Shinoda, Risa and Furuta, Ryosuke and Sato, Yoichi},
+  booktitle={Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+  year={2027},
+  pages={11035-11045}
+}
+</code></pre>
 		</section>
 
 	</div>
